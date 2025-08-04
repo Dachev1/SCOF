@@ -1,0 +1,22 @@
+[
+    {
+        "name": "CARDHOLDER",
+        "value": "CARDHOLDER"
+    },
+    {
+        "name": "MERCHANT",
+        "value": "MERCHANT"
+    },
+    {
+        "name": "ISSUER",
+        "value": "ISSUER"
+    },
+    {
+        "name": "WALLET",
+        "value": "WALLET"
+    },
+    {
+        "name": "EXISTING_CREDENTIAL",
+        "value": "EXISTING_CREDENTIAL"
+    }
+]

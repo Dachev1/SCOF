@@ -1,0 +1,18 @@
+[
+    {
+        "name": "--Select--",
+        "value": ""
+    },
+    {
+        "name": "3D Secure (3DS)",
+        "value": "01"
+    },
+    {
+        "name": "Proprietary method of authentication",
+        "value": "06"
+    },
+    {
+        "name": "FIDO2 authentication",
+        "value": "07"
+    }
+]
