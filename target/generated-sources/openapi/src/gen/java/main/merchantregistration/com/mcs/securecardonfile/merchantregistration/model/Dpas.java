@@ -56,7 +56,7 @@ import com.mcs.securecardonfile.merchantregistration.invoker.JSON;
  */
 @com.fasterxml.jackson.annotation.JsonInclude(com.fasterxml.jackson.annotation.JsonInclude.Include.NON_NULL)
 @com.fasterxml.jackson.annotation.JsonIgnoreProperties(ignoreUnknown = true)
-@jakarta.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2025-08-04T21:12:09.957040685Z[Etc/UTC]")
+@jakarta.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-01-02T12:52:36.405244+02:00[Europe/Sofia]")
 public class Dpas {
   public static final String SERIALIZED_NAME_SRC_DPA_ID = "srcDpaId";
   @SerializedName(SERIALIZED_NAME_SRC_DPA_ID)

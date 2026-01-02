@@ -53,7 +53,7 @@ import com.mcs.securecardonfile.checkout.invoker.JSON;
  */
 @com.fasterxml.jackson.annotation.JsonInclude(com.fasterxml.jackson.annotation.JsonInclude.Include.NON_NULL)
 @com.fasterxml.jackson.annotation.JsonIgnoreProperties(ignoreUnknown = true)
-@jakarta.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2025-08-04T21:12:10.647834219Z[Etc/UTC]")
+@jakarta.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-01-02T12:52:36.550087+02:00[Europe/Sofia]")
 public class CheckoutResponseJWS {
   public static final String SERIALIZED_NAME_JOSE_HEADER = "jose_header";
   @SerializedName(SERIALIZED_NAME_JOSE_HEADER)

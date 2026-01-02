@@ -82,7 +82,7 @@ function updateScenario(scenarioKey) {
             example: {
                 srcClientId: "caadb6b1-cc2d-4d16-8874-bdbbe40243ab",
                 serviceId:
-                    "SECURE_COF_MERCHANT#MACS_SANDBOX_DMERC#01",
+                    "SECURE_COF_MERCHANT_OBO#MACS_SANDBOX_DMERC#01",
                 srcDpaId: "caadb6b1-cc2d-4d16-8874-bdbbe40243ab_dpa1",
                 cardSource: "CARDHOLDER",
                 identityType: "EXTERNAL_ACCOUNT_ID",

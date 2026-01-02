@@ -2,7 +2,7 @@
 
 Secure Card on File Checkout API
 - API version: 1.0.0
-  - Build date: 2025-08-04T21:12:10.647834219Z[Etc/UTC]
+  - Build date: 2026-01-02T12:52:36.550087+02:00[Europe/Sofia]
 
 Checkout end point used by Secure Card on File Integrators to receive payload data from the Mastercard Checkout Solutions and send the results of transaction authorization back to the Mastercard. Endpoints are available to retrieve payload data and send the outcome of a payment or checkout.
 

@@ -1,23 +1,11 @@
 [
     {
-        "name": "SECURE_COF_MERCHANT",
-        "value": "SECURE_COF_MERCHANT"
-    },
-    {
         "name": "SECURE_COF_MERCHANT_OBO",
         "value": "SECURE_COF_MERCHANT_OBO"
     },
     {
-        "name": "SECURE_COF_COMMERCE_PLATFORM",
-        "value": "SECURE_COF_COMMERCE_PLATFORM"
-    },
-    {
         "name": "SECURE_COF_COMMERCE_PLATFORM_OBO",
         "value": "SECURE_COF_COMMERCE_PLATFORM_OBO"
-    },
-    {
-        "name": "SECURE_COF_MERCHANT_OBO_SHARED",
-        "value": "SECURE_COF_MERCHANT_OBO_SHARED"
     }
 ]
 

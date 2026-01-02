@@ -51,7 +51,7 @@ import com.mcs.securecardonfile.checkoutcard.invoker.JSON;
  */
 @com.fasterxml.jackson.annotation.JsonInclude(com.fasterxml.jackson.annotation.JsonInclude.Include.NON_NULL)
 @com.fasterxml.jackson.annotation.JsonIgnoreProperties(ignoreUnknown = true)
-@jakarta.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2025-08-04T21:12:07.585693806Z[Etc/UTC]")
+@jakarta.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-01-02T12:52:35.868298+02:00[Europe/Sofia]")
 public class DelegatedAuthenticationModel {
   /**
    * Supported Token Authentication Framework (TAF) implementation. TAF enables Cardholder authentication on tokenized transactions for Mastercard Checkout Solutions (MCS). Mastercard currently offers version AE_TYPE_3 and AE_TYPE_4.  * &#x60;AE_TYPE_3&#x60; indicates that the card is eligible for authentication in the Acquirer domain without Merchant liability protection.  * &#x60;AE_TYPE_4&#x60; indicates that the card is eligible for authentication in the Acquirer domain with Merchant liability protection. 

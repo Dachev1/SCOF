@@ -817,18 +817,9 @@ $(document).ready(function () {
         const val = $(this).val();
         const $programNameInput = $card.find('[name="programName"]');
         const $serviceIdInput = $card.find('[name="serviceId"]');
-        if (val === "SECURE_COF_MERCHANT") {
-            $programNameInput.val("");
-            $serviceIdInput.val(serviceId)
-        } else if (val === "SECURE_COF_MERCHANT_OBO") {
+        if (val === "SECURE_COF_MERCHANT_OBO") {
             $programNameInput.val("TestCFEN");
             $serviceIdInput.val("")
-        } else if (val === "SECURE_COF_MERCHANT_OBO_SHARED") {
-            $programNameInput.val("TestShare");
-            $serviceIdInput.val("")
-        } else if (val === "SECURE_COF_COMMERCE_PLATFORM") {
-            $programNameInput.val("TestCFEN");
-            $serviceIdInput.val(serviceId)
         } else if (val === "SECURE_COF_COMMERCE_PLATFORM_OBO") {
             $programNameInput.val("TestCFEN");
             $serviceIdInput.val(serviceId)

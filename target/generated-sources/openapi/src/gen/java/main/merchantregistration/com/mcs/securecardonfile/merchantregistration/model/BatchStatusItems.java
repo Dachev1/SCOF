@@ -55,7 +55,7 @@ import com.mcs.securecardonfile.merchantregistration.invoker.JSON;
  */
 @com.fasterxml.jackson.annotation.JsonInclude(com.fasterxml.jackson.annotation.JsonInclude.Include.NON_NULL)
 @com.fasterxml.jackson.annotation.JsonIgnoreProperties(ignoreUnknown = true)
-@jakarta.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2025-08-04T21:12:09.957040685Z[Etc/UTC]")
+@jakarta.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-01-02T12:52:36.405244+02:00[Europe/Sofia]")
 public class BatchStatusItems {
   /**
    * The action to be performed on the Digital Payment Application (DPA). The selected action will be applied to all DPAs provided in the items list.  __ADD__ - Add DPA  __UPDATE__ - Update DPA  __DELETE__ - Delete DPA  Note: A limited number of DPA fields can be changed using the &#39;UPDATE&#39; action. These are dpaPresentationName, dpaLogoUri, merchantCategoryCode and threeDSDefaultData. Please refer to the example for a minimal use case. 
